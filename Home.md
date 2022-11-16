@@ -5,3 +5,5 @@
 3. Unzip **nucplot.tar.gz**, and put them in your desired location in my case `"~/Users/bofillderosf/Desktop/programs/nucplot"`
 4. Compiling HBPLUS `cd ~/Desktop/programs/hbplus/`
 5. Compiling HBPLUS `make`
+6. `cd ../`
+7. Compiling NUCPLOT `cd ~/Desktop/programs/nucplot/`
