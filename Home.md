@@ -9,4 +9,4 @@
 7. Compiling NUCPLOT `cc -o nucplot nucplot.c -lm`
 8. Compiling NUCPLOT `cc -o hbadd hbadd.c -lm`
 9. Download from [https://files.wwpdb.org/pub/pdb/data/monomers/components.cif](https://files.wwpdb.org/pub/pdb/data/monomers/components.cif) **components.cif**
-10. Place **components.cif** inside _/nucplot_ folder
+10. Place **components.cif** inside `"~/Users/bofillderosf/Desktop/programs/nucplot"` folder
