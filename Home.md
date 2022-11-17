@@ -1,4 +1,4 @@
-# Welcome to the NUCPLOT-Installation-For-Dummies wiki (Mac)!
+# Welcome to the NUCPLOT Installation For Dummies (Mac)!
 
 1. Download the code from [https://www.ebi.ac.uk/thornton-srv/software/NUCPLOT/](https://www.ebi.ac.uk/thornton-srv/software/NUCPLOT/)
 2. Unzip **hbplus.tar.gz**, and put them in your desired location in my case `"~/Users/bofillderosf/Desktop/programs/hbplus"`
@@ -6,4 +6,6 @@
 4. Compiling HBPLUS `cd ~/Desktop/programs/hbplus/`
 5. Compiling HBPLUS `make`
 6. `cd ../`
-7. Compiling NUCPLOT `cd ~/Desktop/programs/nucplot/`
+7. Compiling NUCPLOT `cc -o nucplot nucplot.c -lm`
+8. Compiling NUCPLOT `cc -o hbadd hbadd.c -lm`
+9. Download from [https://files.wwpdb.org/pub/pdb/data/monomers/components.cif](https://files.wwpdb.org/pub/pdb/data/monomers/components.cif) `components.cif` 
