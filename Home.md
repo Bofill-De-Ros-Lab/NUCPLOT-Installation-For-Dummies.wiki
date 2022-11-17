@@ -56,4 +56,7 @@ alias hbplus $hbdir'/hbplus'
 
 ## RUNNING NUCPLOT
 ### Running NUCPLOT
-1. Run `nucplot [pdb filename]` for example `nucplot ~/Desktop/programs/data/7yyn_mod.pdb`
+* Run `nucplot [pdb filename]` for example `nucplot ~/Desktop/programs/data/7yyn.pdb`
+* Output 1: `nucplot.ps` (will be found in home directory)
+* Output 2: `7yyn.bond` (will be found in home directory) is a text file containing a list of interactions shown on the plot, where 7yyn_mod is the PDB code.
+* Learn more about the settings in the **README** file
