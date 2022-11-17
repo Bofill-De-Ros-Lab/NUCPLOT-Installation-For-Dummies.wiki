@@ -11,8 +11,12 @@
 6. `cd ../`
 7. Compiling NUCPLOT `cc -o nucplot nucplot.c -lm`
 8. Compiling NUCPLOT `cc -o hbadd hbadd.c -lm`
+
+## HET GROUP DICTIONARY
 9. Download from [https://files.wwpdb.org/pub/pdb/data/monomers/components.cif](https://files.wwpdb.org/pub/pdb/data/monomers/components.cif) **components.cif**
 10. Place **components.cif** inside `"~/Users/bofillderosf/Desktop/programs/nucplot"` folder
+
+## ASSIGNMENT OF ALIASES/LOGICAL NAMES
 11. Create **.bashrc** (I didn't have it) using `touch ~/.bashrc`
 12. Create **.cshrc** (I didn't have it) using `touch ~/.cshrc`
 13. Check the newly created files using `ls -lha` to see the hidden files
