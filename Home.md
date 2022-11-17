@@ -1,5 +1,5 @@
 # Welcome to the NUCPLOT Installation For Dummies (Mac)!
-_Steps adapted from Nicholas Luscombe & Roman Laskowski README file_
+_Steps adapted from Nicholas Luscombe & Roman Laskowski **[README](https://github.com/Bofill-De-Ros-Lab/NUCPLOT-Installation-For-Dummies/blob/main/README_Xavi)** file_
 
 ## INSTALLATION OF PROGRAMS
 ### Preliminary steps
