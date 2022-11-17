@@ -11,3 +11,6 @@
 9. Download from [https://files.wwpdb.org/pub/pdb/data/monomers/components.cif](https://files.wwpdb.org/pub/pdb/data/monomers/components.cif) **components.cif**
 10. Place **components.cif** inside `"~/Users/bofillderosf/Desktop/programs/nucplot"` folder
 11. Create **.bashrc** (I didn't have it) using `touch ~/.bashrc`
+12. Create **.cshrc** (I didn't have it) using `touch ~/.cshrc`
+
+`nano ~/.bashrc`
