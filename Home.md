@@ -29,5 +29,22 @@ alias  hbplus=$hbdir'/hbplus'
 ```
 16. Save using **^O WriteOut** `control+O` and `return`, then exit using **^X Exit** `control+X`
 17. Save using ^O WriteOut `control+O` and `return`
+18. Edit **.cshrc** using `nano ~/.cshrc`
+19. Paste the following:
+```
+# NUCPLOT
+# -------
+set nucdir = '/Users/bofillderosf/Desktop/programs/nucplot'
+setenv nucdir '/Users/bofillderosf/Desktop/programs/nucplot'
+alias nucplot $nucdir'/nucplot.scr'
+
+# HBPLUS
+# ------
+set hbdir = '/Users/bofillderosf/Desktop/programs/hbplus'
+setenv hbdir '/Users/bofillderosf/Desktop/programs/hbplus'
+alias hbplus $hbdir'/hbplus'
+```
+20. Save using **^O WriteOut** `control+O` and `return`, then exit using **^X Exit** `control+X`
+21. Save using ^O WriteOut `control+O` and `return`
 
 `nano ~/.bashrc`
