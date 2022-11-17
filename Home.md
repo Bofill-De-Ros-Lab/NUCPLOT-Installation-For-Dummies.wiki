@@ -14,12 +14,12 @@
 12. Create **.cshrc** (I didn't have it) using `touch ~/.cshrc`
 13. Check the newly created files using `ls -lha` to see the hidden files
 14. Edit **.bashrc** using `nano ~/.bashrc`
-15. Paste `# NUCPLOT`
+15. Paste the following:
+`# NUCPLOT`
 `# -------`
 `export nucdir='/Users/bofillderosf/Desktop/programs/nucplot'`
 `alias  nucplot=$nucdir'/nucplot.scr'`
 `alias  nuconly=$nucdir'/nuconly.scr'`
-
 `# HBPLUS`
 `# ------`
 `export hbdir='/Users/bofillderosf/Desktop/programs/hbplus'`
