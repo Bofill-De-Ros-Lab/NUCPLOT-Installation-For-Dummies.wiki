@@ -61,3 +61,4 @@ alias hbplus $hbdir'/hbplus'
 * Output 1: `nucplot.ps` (will be found in home directory)
 * Output 2: `7yyn.bond` (will be found in home directory) is a text file containing a list of interactions shown on the plot, where 7yyn is the PDB code.
 * Learn more about the settings in the **README** file
+* Also: [http://www.csb.yale.edu/userguides/graphics/nucplot/contents.html](http://www.csb.yale.edu/userguides/graphics/nucplot/contents.html)
