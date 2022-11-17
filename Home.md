@@ -27,6 +27,7 @@ alias  nuconly=$nucdir'/nuconly.scr'
 export hbdir='/Users/bofillderosf/Desktop/programs/hbplus'
 alias  hbplus=$hbdir'/hbplus'
 ```
-
+16. Save using **^O WriteOut** `control+O` and `return`, then exit using **^X Exit** `control+X`
+17. Save using ^O WriteOut `control+O` and `return`
 
 `nano ~/.bashrc`
