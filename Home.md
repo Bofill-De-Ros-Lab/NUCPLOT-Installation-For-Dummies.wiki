@@ -10,3 +10,4 @@
 8. Compiling NUCPLOT `cc -o hbadd hbadd.c -lm`
 9. Download from [https://files.wwpdb.org/pub/pdb/data/monomers/components.cif](https://files.wwpdb.org/pub/pdb/data/monomers/components.cif) **components.cif**
 10. Place **components.cif** inside `"~/Users/bofillderosf/Desktop/programs/nucplot"` folder
+11. Create **.bashrc** (I didn't have it) using `touch ~/.bashrc`
