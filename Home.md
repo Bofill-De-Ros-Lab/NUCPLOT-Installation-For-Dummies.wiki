@@ -28,9 +28,8 @@ export hbdir='/Users/bofillderosf/Desktop/programs/hbplus'
 alias  hbplus=$hbdir'/hbplus'
 ```
 16. Save using **^O WriteOut** `control+O` and `return`, then exit using **^X Exit** `control+X`
-17. Save using ^O WriteOut `control+O` and `return`
-18. Edit **.cshrc** using `nano ~/.cshrc`
-19. Paste the following:
+17. Edit **.cshrc** using `nano ~/.cshrc`
+18. Paste the following:
 ```
 # NUCPLOT
 # -------
@@ -44,7 +43,7 @@ set hbdir = '/Users/bofillderosf/Desktop/programs/hbplus'
 setenv hbdir '/Users/bofillderosf/Desktop/programs/hbplus'
 alias hbplus $hbdir'/hbplus'
 ```
-20. Save using **^O WriteOut** `control+O` and `return`, then exit using **^X Exit** `control+X`
-21. Save using ^O WriteOut `control+O` and `return`
+19. Save using **^O WriteOut** `control+O` and `return`, then exit using **^X Exit** `control+X`
+20. After editing the **.bashrc** and **.cshrc** files set it up using `source .bashrc`
 
-`nano ~/.bashrc`
+
