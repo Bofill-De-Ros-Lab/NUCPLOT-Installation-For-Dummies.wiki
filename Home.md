@@ -1,11 +1,11 @@
 # Welcome to the NUCPLOT Installation For Dummies (Mac)!
 
-## PRLIMINARY STEPS
+### PRLIMINARY STEPS
 1. Download the code from [https://www.ebi.ac.uk/thornton-srv/software/NUCPLOT/](https://www.ebi.ac.uk/thornton-srv/software/NUCPLOT/)
 2. Unzip **hbplus.tar.gz**, and put them in your desired location in my case `"~/Users/bofillderosf/Desktop/programs/hbplus"`
 3. Unzip **nucplot.tar.gz**, and put them in your desired location in my case `"~/Users/bofillderosf/Desktop/programs/nucplot"`
 
-## COMPILING THE PROGRAMS
+### COMPILING THE PROGRAMS
 4. Compiling HBPLUS `cd ~/Desktop/programs/hbplus/`
 5. Compiling HBPLUS `make`
 6. `cd ../`
@@ -16,7 +16,7 @@
 9. Download from [https://files.wwpdb.org/pub/pdb/data/monomers/components.cif](https://files.wwpdb.org/pub/pdb/data/monomers/components.cif) **components.cif**
 10. Place **components.cif** inside `"~/Users/bofillderosf/Desktop/programs/nucplot"` folder
 
-## ASSIGNMENT OF ALIASES/LOGICAL NAMES
+### ASSIGNMENT OF ALIASES/LOGICAL NAMES
 11. Create **.bashrc** (I didn't have it) using `touch ~/.bashrc`
 12. Create **.cshrc** (I didn't have it) using `touch ~/.cshrc`
 13. Check the newly created files using `ls -lha` to see the hidden files
@@ -53,4 +53,4 @@ alias hbplus $hbdir'/hbplus'
 19. Save using **^O WriteOut** `control+O` and `return`, then exit using **^X Exit** `control+X`
 20. After editing the **.bashrc** and **.cshrc** files set it up using `source .bashrc`
 
-
+## RUNNING NUCPLOT
