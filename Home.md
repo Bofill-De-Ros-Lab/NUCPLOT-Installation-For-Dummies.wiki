@@ -1,4 +1,5 @@
 # Welcome to the NUCPLOT Installation For Dummies (Mac)!
+_Steps adapted from Nicholas Luscombe & Roman Laskowski README file_
 
 ## INSTALLATION OF PROGRAMS
 ### Preliminary steps
