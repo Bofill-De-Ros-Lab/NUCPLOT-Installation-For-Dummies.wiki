@@ -55,3 +55,5 @@ alias hbplus $hbdir'/hbplus'
 20. After editing the **.bashrc** and **.cshrc** files set it up using `source .bashrc`
 
 ## RUNNING NUCPLOT
+### Running NUCPLOT
+1. Run `nucplot [pdb filename]` for example `nucplot ~/Desktop/programs/data/7yyn_mod.pdb`
