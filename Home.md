@@ -60,5 +60,5 @@ alias hbplus $hbdir'/hbplus'
 * Run `nucplot [pdb filename]` for example `nucplot ~/Desktop/programs/data/7yyn.pdb`
 * Output 1: `nucplot.ps` (will be found in home directory)
 * Output 2: `7yyn.bond` (will be found in home directory) is a text file containing a list of interactions shown on the plot, where 7yyn is the PDB code.
-* Learn more about the settings in the **README** file
+* Learn more about the settings in the **[README](https://github.com/Bofill-De-Ros-Lab/NUCPLOT-Installation-For-Dummies/blob/main/README_Xavi)** file
 * Also: [http://www.csb.yale.edu/userguides/graphics/nucplot/contents.html](http://www.csb.yale.edu/userguides/graphics/nucplot/contents.html)
